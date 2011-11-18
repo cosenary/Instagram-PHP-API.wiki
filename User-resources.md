@@ -1,3 +1,7 @@
+## User info
+
+Example response:
+
     {
       "data": {
         "id": "1574083",
@@ -7,10 +11,12 @@
         "profile_picture": "http://distillery.s3.amazonaws.com/profiles/profile_1574083_75sq_1295469061.jpg",
         "bio": "This is my bio",
         "website": "http://snoopdogg.com",
-        "counts: {
+        "counts": {
           "media": 1320,
           "follows": 420,
           "followed_by": 3410 
         }
       }
     }
+
+## User search
