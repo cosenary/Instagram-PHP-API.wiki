@@ -1,0 +1,1 @@
+Welcome to the Instagram-PHP-API wiki!
