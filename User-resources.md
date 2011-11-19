@@ -25,7 +25,7 @@ Example response:
 
 ## User search ##
 
-> `public`
+> `public access`
 
     searchUser($name)
 
@@ -57,7 +57,7 @@ Example response:
 
 ## User feed ##
 
-> `authenticated`
+> `authenticated access`
 
     getUserFeed()
 
@@ -119,7 +119,7 @@ Example response:
 
 ## User likes ##
 
-> `authenticated`
+> `authenticated access`
 
     getUserLikes()
 
