@@ -115,7 +115,7 @@ Example response:
           "id": "3"
         }
       }]
-  }
+    }
 
 ## User likes ##
 
@@ -251,4 +251,8 @@ Example response:
       }]
     }
 
+**Public user methods**
+
+
 **Authenticated user methods**
+There methods require a authenticated user.
