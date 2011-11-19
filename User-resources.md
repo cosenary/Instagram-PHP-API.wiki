@@ -258,4 +258,4 @@ These methods require only a `client_id`, so you can setup the class with:
 
 **Restricted user methods**
 
-Methods with this label require an authenticated user with an `access_token`. For more informations have a look at the *Get started* guide, especially the *Authenticate user (OAuth2)* chapter.
+Methods with this label require an authenticated user with an `access_token`. For more informations have a look at the [*Get started*](https://github.com/cosenary/Instagram-PHP-API) guide, especially the *Authenticate user (OAuth2)* chapter.
