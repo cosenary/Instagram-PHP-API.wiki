@@ -94,6 +94,8 @@ Example response:
 
 ## Search Media ##
 
+> `public access`
+
     searchMedia($lat, $lng, $params)
 
 Example response:
