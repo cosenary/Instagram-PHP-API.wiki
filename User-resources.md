@@ -57,7 +57,7 @@ Example response:
 
 ## User feed ##
 
-> `authenticated access`
+> `restricted access`
 
     getUserFeed()
 
@@ -119,7 +119,7 @@ Example response:
 
 ## User likes ##
 
-> `authenticated access`
+> `restricted access`
 
     getUserLikes()
 
@@ -181,7 +181,7 @@ Example response:
 
 ## User media ##
 
-> `authenticated`
+> `restricted access`
 
     getUserMedia($id)
 
@@ -252,7 +252,7 @@ Example response:
     }
 
 **Public user methods**
+These methods require only a `client_id`. You can call them with 
 
-
-**Authenticated user methods**
-There methods require a authenticated user.
+**Restricted user methods**
+Methods with this label require an authenticated user and an `access_token`.
