@@ -252,7 +252,9 @@ Example response:
     }
 
 **Public user methods**
+
 These methods require only a `client_id`. You can call them with 
 
 **Restricted user methods**
+
 Methods with this label require an authenticated user and an `access_token`.
