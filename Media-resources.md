@@ -96,7 +96,7 @@ Example response:
 
 > `public access`
 
-    searchMedia($lat, $lng, $params)
+    searchMedia($lat, $lng)
 
 Example response:
 
