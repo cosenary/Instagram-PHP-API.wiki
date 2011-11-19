@@ -1,6 +1,9 @@
 ## User info ##
 
-Example response of `getUser($id)`:
+Example response
+
+    getUser($id)
+
 > `public access`
 
     {
@@ -22,7 +25,10 @@ Example response of `getUser($id)`:
 
 ## User search ##
 
-Example response of `searchUser($name)`:
+Example response
+
+    searchUser($name)
+
 > `public`
 
 ## User feed ##
@@ -81,13 +87,15 @@ Example response of `getUserFeed()`:
           "profile_picture": "http://distillery.s3.amazonaws.com/profiles/profile_3_75sq_1295574122.jpg",
           "id": "3"
         }
-      },
-    ...]
+      }]
   }
 
 ## User likes ##
 
-Example response of `getUserLikes()`:
+Example response
+
+    getUserLikes()
+
 > `authenticated`
 
     {
@@ -146,7 +154,10 @@ Example response of `getUserLikes()`:
 
 ## User media ##
 
-Example response of `getUserMedia($id)`:
+Example response
+
+    getUserMedia($id)
+
 > `authenticated`
 
     {
