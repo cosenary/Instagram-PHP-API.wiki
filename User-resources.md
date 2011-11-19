@@ -253,8 +253,9 @@ Example response:
 
 **Public user methods**
 
-These methods require only a `client_id`. You can call them with 
+These methods require only a `client_id`, so you can setup the class with:
+`new Instagram('YOUR_APP_KEY')`
 
 **Restricted user methods**
 
-Methods with this label require an authenticated user and an `access_token`.
+Methods with this label require an authenticated user with an `access_token`. For more informations have a look at the *Get started* guide, especially the *Authenticate user (OAuth2)* chapter.
