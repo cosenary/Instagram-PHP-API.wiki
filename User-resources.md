@@ -1,10 +1,10 @@
 ## User info ##
 
-Example response
+> `public access`
 
     getUser($id)
 
-> `public access`
+Example response:
 
     {
       "data": {
@@ -25,16 +25,43 @@ Example response
 
 ## User search ##
 
-Example response
+> `public`
 
     searchUser($name)
 
-> `public`
+Example response:
+
+    {
+    "data": [{
+        "username": "jack",
+        "first_name": "Jack",
+        "profile_picture": "http://distillery.s3.amazonaws.com/profiles/profile_66_75sq.jpg",
+        "id": "66",
+        "last_name": "Dorsey"
+    },
+    {
+        "username": "sammyjack",
+        "first_name": "Sammy",
+        "profile_picture": "http://distillery.s3.amazonaws.com/profiles/profile_29648_75sq_1294520029.jpg",
+        "id": "29648",
+        "last_name": "Jack"
+    },
+    {
+        "username": "jacktiddy",
+        "first_name": "Jack",
+        "profile_picture": "http://distillery.s3.amazonaws.com/profiles/profile_13096_75sq_1286441317.jpg",
+        "id": "13096",
+        "last_name": "Tiddy"
+    }]
+}
 
 ## User feed ##
 
-Example response of `getUserFeed()`:
 > `authenticated`
+
+    getUserFeed()
+
+Example response:
 
     {
       "data": [{
@@ -92,11 +119,11 @@ Example response of `getUserFeed()`:
 
 ## User likes ##
 
-Example response
+> `authenticated`
 
     getUserLikes()
 
-> `authenticated`
+Example response:
 
     {
       "data": [{
@@ -154,11 +181,11 @@ Example response
 
 ## User media ##
 
-Example response
+> `authenticated`
 
     getUserMedia($id)
 
-> `authenticated`
+Example response:
 
     {
       "data": [{
