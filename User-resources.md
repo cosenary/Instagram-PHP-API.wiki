@@ -1,8 +1,9 @@
 ## User info ##
 
-> `public access`
+> `public access` , `restricted access`
 
-    getUser($id)
+    getUser($id)   // returns info according to a user id    [public]
+    getUser()      // returns info of the authenticated user [restricted]
 
 Example response:
 
