@@ -182,11 +182,11 @@ Example response:
       }]
     }
 
-**Public user methods**
+**Public media methods**
 
 These methods require only a `client_id`, so you can setup the class with:
 `new Instagram('YOUR_APP_KEY')`
 
-**Restricted user methods**
+**Restricted media methods**
 
 Methods with this label require an authenticated user with an `access_token`. For more informations have a look at the [*Get started*](https://github.com/cosenary/Instagram-PHP-API) guide, especially the *Authenticate user (OAuth2)* chapter.
