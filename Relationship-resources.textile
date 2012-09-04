@@ -1,0 +1,24 @@
+<pre><code>
+function following($id) {
+$instagram = new Instagram(array(
+  'apiKey'      => '12345678912345678912345678912345',
+  'apiSecret'   => '12345678912345678912345678912345',
+  'apiCallback' => 'http://blablabla.com/success.php'
+));
+
+
+$token = "your_access_token";
+$instagram->setAccessToken($token);
+
+$result = $instagram->modifyRelationship("follow", $id);
+
+if ($result->meta->code === 200) {
+  echo '<center>Now following $id</center>';
+} else {
+  echo '<center>Something wrong :(</center>';
+}
+
+}
+
+www.altunoren.net
+</code></pre>
