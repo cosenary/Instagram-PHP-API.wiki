@@ -12,4 +12,4 @@ curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
 curl_setopt($ch, CURLOPT_SSL_VERIFYHOST, false);
 ```
 
-Thanks [@thefrosty](https://github.com/cosenary/Instagram-PHP-API/issues/7) for pointing out the issue with cURL.
+Thanks [@petethecat](https://github.com/cosenary/Instagram-PHP-API/issues/7) for pointing out the issue with cURL.
