@@ -1,3 +1,9 @@
+---
+
+**Update:** This issue has been fixed with version `1.9`.
+
+---
+
 If you intend to use the Instagram class in a local dev environment, you might experience an error with localhost:
 
 ```
